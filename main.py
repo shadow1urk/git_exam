@@ -1,2 +1,2 @@
-def say_hello():
-    print("hello <3")
+def say_hello(name):
+    print(f"hello, {name}")
